@@ -23,6 +23,8 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
     qt_add_executable(ImageViewer
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
+        imageviewer.h
+        imageviewer.h imageviewer.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET ImageViewer APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
